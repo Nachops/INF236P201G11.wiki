@@ -5,6 +5,6 @@ Página de inicio de nuestra _Wiki_
 * [Actores relevantes](./Actores-relevantes)
 * [Diagrama de Contexto](./Diagrama-de-contexto)
 * [Diagrama de Dominio](./Diagrama-de-dominio)
-* [Diagrama de Secuencia](./Diagrama-de-contexto)
+* [Diagrama de Secuencia](./Diagrama-de-secuencia)
 * [Levantamiento del Proyecto](./Levantamiento-del-proyecto)
 
