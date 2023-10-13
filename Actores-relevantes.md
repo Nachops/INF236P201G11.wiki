@@ -1,0 +1,1 @@
+_Los actores relevantes dentro de la problemática son: Pacientes – Secretaría – Funcionarios del Área de Imagenología._
