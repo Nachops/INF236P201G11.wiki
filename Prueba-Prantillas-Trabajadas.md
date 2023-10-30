@@ -1,0 +1,1 @@
+*En está página se encuentra toda la información necesaria para comprobar el correcto funcionamiento de las plantillas trabajadas*
