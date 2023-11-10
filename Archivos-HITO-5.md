@@ -2,7 +2,7 @@
 
 Previo a comprobar el correcto funcionamiento de las plantillas trabajadas usted debe contar con su IP agregada dentro de la base de datos del proyecto ya que MongoDB utiliza para brindar mayor seguridad a quienes utilicen su servicio por lo que si usted no realiza este paso, no podrá acceder a la base de datos, tras esto usted debe dirijirse a la ubicación de los archivos, descargarlos y mediante su editor de código favorito acceder a la carpeta client y ejecutar el comando npm start y ademas ir a la carpeta server y ejecutar el comando npm run dev.
 
-*Archivos: https://github.com/Nachops/INF236P201G11/tree/Hito5*
+*Ubicación archivos: https://github.com/Nachops/INF236P201G11/tree/Hito5*
 
 *Base de datos inicial:*
 
