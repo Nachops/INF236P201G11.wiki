@@ -7,12 +7,12 @@ Previo a comprobar el correcto funcionamiento de las plantillas trabajadas usted
 ![image](https://github.com/Nachops/INF236P201G11/assets/147895235/52933cd4-78e8-43ca-a5b9-e4fffa2440de)
 
 
-*Se agrega la opción "Ingresar Hora":*
+*Se agrega la nueva funcionalidad "Ingresar Hora":*
 
 ![image](https://github.com/Nachops/INF236P201G11/assets/147895235/d77f1a56-1b22-425e-beb4-a9fb56902531)
 
 
-*Formulario para ingresar hora:*
+*Formulario donde el paciente agenda su hora:*
 
 ![image](https://github.com/Nachops/INF236P201G11/assets/147895235/56fcefc6-1c39-419a-960e-f5e953e6170c)
 
