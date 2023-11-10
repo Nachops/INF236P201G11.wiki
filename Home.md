@@ -8,5 +8,6 @@ Página de inicio de nuestra _Wiki_
 * [Diagrama de Secuencia](./Diagrama-de-secuencia)
 * [Levantamiento del Proyecto](./Levantamiento-del-proyecto)
 * [Archivos Hito 4](./Archivos-HITO-4)
+* [Archivos Hito 5](./Archivos-HITO-5)
 
 
