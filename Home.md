@@ -9,5 +9,7 @@ Página de inicio de nuestra _Wiki_
 * [Levantamiento del Proyecto](./Levantamiento-del-proyecto)
 * [Archivos Hito 4](./Archivos-HITO-4)
 * [Archivos Hito 5](./Archivos-HITO-5)
+* [Calificación del Proyecto](./Calificación-proyecto)
+
 
 
