@@ -1,1 +1,1 @@
-Hola
+Previo a determinar el éxito o fracaso del proyecto es necesario describir la historia de usuario que buscó satisfacer nuestro proyecto. La HU 02 describía que un paciente tras haber agendado una hora este pudiese comprobar los datos de esta por lo que el éxito del proyecto estará dado si cumple con: es posible agendar una hora, además de ser posible comprobar los datos de esta es por ello que podemos afirmar que nuestro proyecto fue un éxito ya que es completamente funcional y cumple de manera correcta con lo descrito anteriormente.
